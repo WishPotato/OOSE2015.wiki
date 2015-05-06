@@ -1,1 +1,1 @@
-![Ingame](http://gyazo.com/86199791724d1f57670b0b5547f8a76f.jpg)
+![Ingame](http://gyazo.com/86199791724d1f57670b0b5547f8a76f.png)
