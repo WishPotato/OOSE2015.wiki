@@ -1,4 +1,4 @@
-Who: Jacob, Dennis and Anita
+Who: Jacob Friis Nielsen (Rest has left the study: Dennis, Anita)
 
 What: Gauntlet-like game
 
